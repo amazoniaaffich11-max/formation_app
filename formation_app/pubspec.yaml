@@ -1,0 +1,29 @@
+name: formation_app
+description: Application simple avec 6 vidéos intégrées
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  video_player: ^2.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/videos/1. Consulter les taches à réaliser.mp4
+    - assets/videos/2. Réception des affiches.mp4
+    - assets/videos/3. Emplacements à afficher.mp4
+    - assets/videos/4. Valider la pose de l'affiche- Option recherche.mp4
+    - assets/videos/5. Déclaration d'une anomalie.mp4
+    - assets/videos/6. Récap tâches.mp4
